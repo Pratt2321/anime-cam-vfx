@@ -4,13 +4,9 @@ A modular real-time Python VFX pipeline using **OpenCV**, **MediaPipe Tasks** (`
 
 ## Demo
 
-| Gojo — Domain Expansion | Itachi — Genjutsu (Crows) |
+| Gojo — Domain Expansion | Netero — 100-Type Guanyin |
 | :---: | :---: |
-| ![Gojo Infinite Void VFX](assets/demo_gojo.png) | ![Itachi Crow Genjutsu VFX](assets/demo_itachi.png) |
-
-| Naruto — Shadow Clone Jutsu | Netero — 100-Type Guanyin |
-| :---: | :---: |
-| ![Naruto Shadow Clone VFX](assets/demo_naruto.png) | ![Netero Bodhisattva VFX](assets/demo_netero.png) |
+| ![Gojo Infinite Void VFX](assets/gojo_bg.jpg) | ![Netero Bodhisattva VFX](assets/netero_bg.jpg) |
 
 ## Features
 
@@ -48,10 +44,9 @@ teamseffects/
 │       ├── itachi.py          # Silhouette fade-out + procedural crow particles
 │       ├── naruto.py          # Stackable shadow clones + anime smoke bursts
 │       └── netero.py          # Golden 100-Type Guanyin Bodhisattva + mandala
-├── assets/                    # Background artwork & README demo preview images
+├── assets/                    # Background artwork & README preview images
 │   ├── gojo_bg.jpg            # Gojo Infinite Void background image
-│   ├── netero_bg.jpg          # Netero 100-Type Guanyin background image
-│   └── demo_*.png             # README demo preview images (gojo, itachi, naruto, netero)
+│   └── netero_bg.jpg          # Netero 100-Type Guanyin background image
 ├── models/                    # Auto-downloaded MediaPipe model files (gitignored)
 ├── data/                      # Recorded gesture CSV datasets (gitignored)
 ├── artifacts/                 # Saved classifier joblib bundles (gitignored)
