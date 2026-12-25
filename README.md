@@ -2,6 +2,16 @@
 
 A modular real-time Python VFX pipeline using **OpenCV**, **MediaPipe Tasks** (`HandLandmarker` + `ImageSegmenter`), **scikit-learn**, and **pyvirtualcam**. It reads your webcam, classifies custom hand gestures from normalized 3D hand landmarks, runs a debounced trigger state machine, and outputs clean composited VFX frames to **OBS Virtual Camera** (with a separate local preview HUD).
 
+## Demo
+
+| Gojo — Domain Expansion | Itachi — Genjutsu (Crows) |
+| :---: | :---: |
+| ![Gojo Infinite Void VFX](assets/demo_gojo.png) | ![Itachi Crow Genjutsu VFX](assets/demo_itachi.png) |
+
+| Naruto — Shadow Clone Jutsu | Netero — 100-Type Guanyin |
+| :---: | :---: |
+| ![Naruto Shadow Clone VFX](assets/demo_naruto.png) | ![Netero Bodhisattva VFX](assets/demo_netero.png) |
+
 ## Features
 
 - **`collect_gestures.py`**: Records labeled, translation/scale-invariant normalized hand landmarks into CSV via hotkeys (`g`=gojo, `i`=itachi, `s`=naruto 2-hand cross seal, `t`=netero 2-hand heart seal, `n`=neutral, `r`=pause, `q`=quit). Two-hand pair vectors (`data/gestures_pair.csv`, 130 features including overlap & cross-angle perpendicularity) are saved automatically alongside `data/gestures.csv`.
@@ -38,6 +48,10 @@ teamseffects/
 │       ├── itachi.py          # Silhouette fade-out + procedural crow particles
 │       ├── naruto.py          # Stackable shadow clones + anime smoke bursts
 │       └── netero.py          # Golden 100-Type Guanyin Bodhisattva + mandala
+├── assets/                    # Background artwork & README demo preview images
+│   ├── gojo_bg.jpg            # Gojo Infinite Void background image
+│   ├── netero_bg.jpg          # Netero 100-Type Guanyin background image
+│   └── demo_*.png             # README demo preview images (gojo, itachi, naruto, netero)
 ├── models/                    # Auto-downloaded MediaPipe model files (gitignored)
 ├── data/                      # Recorded gesture CSV datasets (gitignored)
 ├── artifacts/                 # Saved classifier joblib bundles (gitignored)
